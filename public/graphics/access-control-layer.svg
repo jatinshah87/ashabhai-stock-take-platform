@@ -1,0 +1,23 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="36" fill="#0E1628"/>
+  <rect x="60" y="60" width="1080" height="780" rx="28" fill="url(#bg)"/>
+  <text x="100" y="126" fill="white" font-size="42" font-family="Arial" font-weight="700">Access Control Security Layer</text>
+  <g fill="#17243B" stroke="#2D4E98">
+    <rect x="160" y="220" width="880" height="82" rx="20"/>
+    <rect x="200" y="328" width="800" height="82" rx="20"/>
+    <rect x="240" y="436" width="720" height="82" rx="20"/>
+    <rect x="280" y="544" width="640" height="82" rx="20"/>
+    <rect x="320" y="652" width="560" height="82" rx="20"/>
+  </g>
+  <text x="422" y="272" fill="white" font-size="26" font-family="Arial">Layer 1: Identity Verification</text>
+  <text x="400" y="380" fill="white" font-size="26" font-family="Arial">Layer 2: Door and Elevator Control</text>
+  <text x="420" y="488" fill="white" font-size="26" font-family="Arial">Layer 3: Visitor Control</text>
+  <text x="394" y="596" fill="white" font-size="26" font-family="Arial">Layer 4: Emergency Integration</text>
+  <text x="354" y="704" fill="white" font-size="26" font-family="Arial">Layer 5: Monitoring and Audit Trail</text>
+  <defs>
+    <linearGradient id="bg" x1="60" y1="60" x2="1140" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10203B"/>
+      <stop offset="1" stop-color="#13294A"/>
+    </linearGradient>
+  </defs>
+</svg>
