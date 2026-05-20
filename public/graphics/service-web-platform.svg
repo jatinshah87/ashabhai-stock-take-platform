@@ -1,0 +1,11 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="36" fill="#F4F7FB"/>
+  <rect x="64" y="84" width="1072" height="732" rx="32" fill="#FFFFFF" stroke="#D9E0EA"/>
+  <rect x="108" y="132" width="984" height="72" rx="20" fill="#0E1628"/>
+  <rect x="108" y="248" width="592" height="220" rx="28" fill="url(#hero)"/>
+  <rect x="732" y="248" width="360" height="220" rx="28" fill="#F4F7FB" stroke="#D9E0EA"/>
+  <rect x="108" y="500" width="300" height="236" rx="28" fill="#F4F7FB" stroke="#D9E0EA"/>
+  <rect x="450" y="500" width="300" height="236" rx="28" fill="#F4F7FB" stroke="#D9E0EA"/>
+  <rect x="792" y="500" width="300" height="236" rx="28" fill="#F4F7FB" stroke="#D9E0EA"/>
+  <defs><linearGradient id="hero" x1="108" y1="248" x2="700" y2="468"><stop stop-color="#0B338F"/><stop offset="1" stop-color="#E60D2E"/></linearGradient></defs>
+</svg>

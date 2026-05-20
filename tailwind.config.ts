@@ -59,8 +59,8 @@ const config: Config = {
           "linear-gradient(160deg, #0f284b 0%, #173765 55%, #295382 100%)",
       },
       fontFamily: {
-        sans: ["Aptos", "Segoe UI", "Trebuchet MS", "sans-serif"],
-        display: ["Aptos Display", "Aptos", "Segoe UI", "sans-serif"],
+        sans: ["Aptos", "Segoe UI Variable Text", "Segoe UI", "Tahoma", "sans-serif"],
+        display: ["Aptos Display", "Bahnschrift", "Segoe UI Variable Display", "Aptos", "sans-serif"],
       },
       screens: {
         tablet: "960px",
